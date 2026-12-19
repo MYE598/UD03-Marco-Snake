@@ -6,7 +6,7 @@ import { Food } from './food.js';
 export const COLS = 25;
 export const ROWS = 25;
 export const CELL_SIZE = 20;
-export const TICK_MS = 120;
+export const TICK_MS = 100;
 
 export class Game {
   constructor(canvas, scoreEl) {

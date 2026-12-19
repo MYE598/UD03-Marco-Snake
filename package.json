@@ -1,0 +1,9 @@
+{
+  "name": "snake-ede",
+  "version": "1.0.0",
+  "description": "Projecte continu d'EDE: Snake en JavaScript + HTML5 Canvas",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\""
+  }
+}

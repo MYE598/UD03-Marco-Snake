@@ -3,8 +3,8 @@ import { Board } from './board.js';
 import { Snake } from './snake.js';
 import { Food } from './food.js';
 
-export const COLS = 20;
-export const ROWS = 20;
+export const COLS = 25;
+export const ROWS = 25;
 export const CELL_SIZE = 20;
 export const TICK_MS = 120;
 

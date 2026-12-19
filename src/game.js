@@ -57,7 +57,7 @@ export class Game {
   draw() {
     this.board.clear();
     this.snake.body.forEach((seg, i) => {
-      this.board.drawCell(seg.x, seg.y, i === 0 ? '#4ade80' : '#22c55e');
+      this.board.drawCell(seg.x, seg.y, i === 0 ? '#60a5fa' : '#2563eb');
     });
     this.board.drawCell(this.food.position.x, this.food.position.y, '#ef4444');
 

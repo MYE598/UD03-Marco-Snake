@@ -75,6 +75,7 @@ export class Game {
       ctx.font = '20px sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('GAME OVER — prem espai', this.board.canvas.width / 2, this.board.canvas.height / 2);
+      ctx.fillText(`Puntuació final: ${this.score}`, this.board.canvas.width / 2, this.board.canvas.height / 2 + 30);
     }
   }
 

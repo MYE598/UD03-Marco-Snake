@@ -1,0 +1,20 @@
+name: Proves del Snake
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instal·lar dependències
+        run: npm install
+
+      - name: Executar proves
+        run: npm test

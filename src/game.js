@@ -20,8 +20,13 @@ export class Game {
     this.food = new Food(COLS, ROWS);
     this.food.respawn(this.snake.body);
     this.score = 0;
+    this.tickMs = TICK_MS;
     this.state = 'PLAYING';
     this.updateScore();
+
+    if (this.loop != null) {
+    this.start();
+}
   }
 
   updateScore() {
@@ -49,6 +54,9 @@ export class Game {
       this.score += 10;
       this.updateScore();
       this.food.respawn(this.snake.body);
+
+      this.tickMs = Math.max(50, this.tickMs - 5);
+      this.start();
     }
 
     this.draw();
@@ -70,11 +78,13 @@ export class Game {
     }
   }
 
-  start() {
-    this.loop = setInterval(() => this.tick(), TICK_MS);
-  }
+start() {
+    this.stop();
+    this.loop = setInterval(() => this.tick(), this.tickMs);
+}
 
-  stop() {
+stop() {
     clearInterval(this.loop);
-  }
+    this.loop = null;
+}
 }
